@@ -32,7 +32,7 @@ I'm passionate about solving technical problems, building practical applications
 
 - Power BI and Tableau
 
-## 📚 Currently Learning
+## 📚 Current Technical Focus 
 
 - Software Engineering and Development
 
