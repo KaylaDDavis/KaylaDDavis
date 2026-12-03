@@ -14,8 +14,6 @@ I'm passionate about solving technical problems, building practical applications
 
 - [Active Directory Home Lab](https://github.com/KaylaDDavis/ActiveDirectoryLab)
 
-- [Linux VM Lab & System Monitoring](https://github.com/KaylaDDavis/-Linux-VM-Lab-System-Monitoring)
-
 ## 🛠️ Technical Skills
 
 - Python and SQL
