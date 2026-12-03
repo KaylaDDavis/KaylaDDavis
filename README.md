@@ -1,17 +1,74 @@
-<h1>Hi, I'm Kayla!
+# Hi, I'm Kayla! 👋
 
-<h2>👨‍💻 IT Projects:</h2>
+I'm an IT Analyst with a B.S. in Information Technology Management and a growing focus on software engineering, automation, cloud computing, DevOps, and artificial intelligence.
 
-- <b>- [Active Directory Home Lab](https://github.com/KaylaDDavis/ActiveDirectoryLab)
-- -[Linux VM Lab + System Monitoring](https://github.com/KaylaDDavis/-Linux-VM-Lab-System-Monitoring)
+I'm passionate about solving technical problems, building practical applications, and continuously expanding my technical skills through hands-on projects.
 
+## 💻 Software Engineering & Automation Projects
 
-<h2>📄 Certificates</h2>
+- [Cloud Incident Management & Automation](https://github.com/KaylaDDavis/Cloud-Incident-Automation)
 
-- [CompTIA A+](https://www.credly.com/badges/71454196-8016-4fb2-a9c0-240fa3a35924/public_url)
-- [CompTIA Security+](https://www.credly.com/badges/6fc70aba-0117-45f4-95d2-2f739ae29e48/public_url)
+  - Python-based incident routing, severity classification, data validation, and batch processing.
 
-<h2> 🤳 Connect with me:</h2>
-<a href="https://www.linkedin.com/in/kayla-davis2300?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="30" height="30">
-</a>
+## 🖥️ IT Infrastructure Projects
+
+- [Active Directory Home Lab](https://github.com/KaylaDDavis/ActiveDirectoryLab)
+
+- [Linux VM Lab & System Monitoring](https://github.com/KaylaDDavis/-Linux-VM-Lab-System-Monitoring)
+
+## 🛠️ Technical Skills
+
+- Python and SQL
+
+- Object-Oriented Programming
+
+- IT Operations and Incident Management
+
+- Power Automate
+
+- Linux and Windows
+
+- Azure DevOps
+
+- Git and GitHub
+
+- Power BI and Tableau
+
+## 📚 Currently Learning
+
+- Software Engineering and Development
+
+- Python Automation
+
+- Data Structures and Algorithms
+
+- Cloud Computing (AWS and Azure)
+
+- DevOps and CI/CD
+
+- Artificial Intelligence and Machine Learning
+
+## 📜 Certifications
+
+- CompTIA Security+
+
+- CompTIA A+
+
+- Scrum Master
+
+## 🎓 Education
+
+B.S. Information Technology Management
+
+Western Governors University
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/kayla-davis2300)
+
+---
+
+Building, learning, and growing one project at a time.
+GitHub - KaylaDDavis/Cloud-Incident-Automation: Python-based cloud incident management system designed to automate incident classification, prioritization, routing, and infastructure monitoring.
+Python-based cloud incident management system designed to automate incident classification, prioritization, routing, and infastructure monitoring. - KaylaDDavis/Cloud-Incident-Automation
+ 
